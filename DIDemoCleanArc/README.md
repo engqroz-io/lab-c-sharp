@@ -42,6 +42,13 @@ The factory currently sets `useFormal = true`, so the demo uses `FormalGreetingS
 3. Enter a name when prompted.
 4. The app prints a greeting and logs the greeting details.
 
+## Useful commands
+```bash
+# Add package NuGet to dependency injection
+dotnet add package Microsoft.Extensions.DependencyInjection
+```
+
+
 ---
 
 # DIDemoCleanArc
@@ -87,3 +94,9 @@ A fábrica define atualmente `useFormal = true`, portanto a demo usa `FormalGree
 2. Execute `dotnet run`.
 3. Digite um nome quando solicitado.
 4. O aplicativo exibe a saudação e registra os detalhes no console.
+
+## Comandos úteis
+```bash
+# Adicionar pacote NuGet para injeção de dependência
+dotnet add package Microsoft.Extensions.DependencyInjection
+```
